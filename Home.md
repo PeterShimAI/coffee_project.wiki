@@ -1,7 +1,7 @@
-# 프로젝트 이름
+# Hey, coffee(*가칭)
 
-### 프로젝트 기간: YYYY.MM.DD ~ (예: 2025.00.00 ~ ) <br>
-### [서비스 바로가기](your-link)
+### 프로젝트 기간: 2025.04.01 ~ 2025.07.30 <br>
+### [서비스 바로가기] https://www.figma.com/board/5VVvBOMVOqEcDkOMLl4vWu/13%EC%A1%B0?node-id=0-1&p=f&t=I1Bo7XT5G6ukqOE4-0
 
 <br>
 
