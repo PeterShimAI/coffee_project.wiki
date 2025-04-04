@@ -1,1 +1,10 @@
-Welcome to the coffee_project wiki!
+프로젝트 이름
+프로젝트 기간: YYYY.MM.DD ~ (예: 2025.00.00 ~ )
+목차
+프로젝트 소개
+주요 기능
+팀원 소개
+기술 스택
+개발 일정
+아키텍처 구조
+API 명세서
